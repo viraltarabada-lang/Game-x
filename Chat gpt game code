@@ -1,0 +1,16 @@
+game1.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>Game</title>
+</head>
+
+<body>
+
+<h2>My Game</h2>
+
+<iframe src="https://example.com/game"
+width="100%" height="600"></iframe>
+
+</body>
+</html>

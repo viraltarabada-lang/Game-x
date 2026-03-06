@@ -1,0 +1,59 @@
+index.html
+<!DOCTYPE html>
+<html>
+<head>
+<title>My Free Games</title>
+
+<style>
+body{
+font-family: Arial;
+background:#111;
+color:white;
+text-align:center;
+}
+
+.games{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:15px;
+padding:20px;
+}
+
+.game{
+background:#222;
+padding:10px;
+border-radius:10px;
+}
+
+img{
+width:100%;
+border-radius:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h1>My Free Games Website</h1>
+
+<div class="games">
+
+<div class="game">
+<a href="game1.html">
+<img src="https://i.imgur.com/4AiXzf8.jpeg">
+<p>Play Game</p>
+</a>
+</div>
+
+<div class="game">
+<a href="game2.html">
+<img src="https://i.imgur.com/4AiXzf8.jpeg">
+<p>Play Game</p>
+</a>
+</div>
+
+</div>
+
+</body>
+</html>
